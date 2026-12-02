@@ -24,4 +24,4 @@ npm-debug.log*
 
 # Local system files
 .DS_Store
-Thumbs.db
+Thumbs.dbatlas-credentials.env
